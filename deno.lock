@@ -1,0 +1,43 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@b-fuze/deno-dom@~0.1.56": "0.1.56",
+    "jsr:@std/fs@^1.0.23": "1.0.23",
+    "jsr:@std/internal@^1.0.12": "1.0.12",
+    "jsr:@std/path@^1.1.4": "1.1.4"
+  },
+  "jsr": {
+    "@b-fuze/deno-dom@0.1.56": {
+      "integrity": "8030e2dc1d8750f1682b53462ab893d9c3470f2287feecbe22f44a88c54ab148"
+    },
+    "@std/fs@1.0.23": {
+      "integrity": "3ecbae4ce4fee03b180fa710caff36bb5adb66631c46a6460aaad49515565a37",
+      "dependencies": [
+        "jsr:@std/internal",
+        "jsr:@std/path"
+      ]
+    },
+    "@std/internal@1.0.12": {
+      "integrity": "972a634fd5bc34b242024402972cd5143eac68d8dffaca5eaa4dba30ce17b027"
+    },
+    "@std/path@1.1.4": {
+      "integrity": "1d2d43f39efb1b42f0b1882a25486647cb851481862dc7313390b2bb044314b5",
+      "dependencies": [
+        "jsr:@std/internal"
+      ]
+    }
+  },
+  "redirects": {
+    "https://esm.sh/gh/jakobhoeg/vscode-pokemon/src/common/pokemon-data.ts": "https://esm.sh/gh/jakobhoeg/vscode-pokemon@433d3c8/src/common/pokemon-data.ts"
+  },
+  "remote": {
+    "https://esm.sh/gh/jakobhoeg/vscode-pokemon@433d3c8/denonext/src/common/pokemon-data.ts.mjs": "825ffe89d563987f8dbf30ae49befaee6948f13ead8a8843de121bb88bb42e8d",
+    "https://esm.sh/gh/jakobhoeg/vscode-pokemon@433d3c8/src/common/pokemon-data.ts": "77b8011c59115ae3eb87d058e59486e70270411ccc6cd9ab786302c4a81b8ffa"
+  },
+  "workspace": {
+    "dependencies": [
+      "jsr:@b-fuze/deno-dom@~0.1.56",
+      "jsr:@std/fs@^1.0.23"
+    ]
+  }
+}

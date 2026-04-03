@@ -1,0 +1,17 @@
+{
+  "imports": {
+    "@b-fuze/deno-dom": "jsr:@b-fuze/deno-dom@^0.1.56",
+    "@std/fs": "jsr:@std/fs@^1.0.23",
+    "vscode-pokemon/": "https://esm.sh/gh/jakobhoeg/vscode-pokemon/src/common/"
+  },
+  "permissions": {
+    "default": {
+      "net": ["www.pokewiki.de:443"],
+      "read": ["./out"],
+      "write": ["./out"]
+    }
+  },
+  "tasks": {
+    "generate": "deno run -P src/generateLanguageFiles.ts"
+  }
+}
